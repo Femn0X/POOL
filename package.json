@@ -1,0 +1,20 @@
+{
+  "name": "pool",
+  "version": "1.0.0",
+  "description": "POOL ",
+  "license": "ISC",
+  "author": "Femn0X",
+  "type": "commonjs",
+  "main": "src/js/index.js",
+  "scripts": {
+    "getData": "node src/js/index.js src/pool/main.pool getData Person",
+    "createPerson": "node src/js/index.js src/pool/main.pool createPerson John 30",
+    "main": "npm run getData && npm run createPerson && npm run getData",
+    "dev": "npm run getData"
+  },
+  "repository":{
+    "type":"git",
+    "url":"https://github.com/Femn0X/POOL"
+  },
+ "keywords":["node","npm","pool","database","in-memory database","in-memory","database management system"]
+}

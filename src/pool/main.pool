@@ -1,0 +1,7 @@
+Person:=[DataBase%nestr]
+ [Persons%list]
+  [{"name"%str,"age"%num,"hieght"%str,"isAdulut"%bool},..]
+ [PersonalData%list]
+  [{"password"%utfstr,"bankDetails"%obj,"lastBackup"%date},..]
+Luca=impl(Person,([{"luca",17,"179cm",calc(self.age)}],{["password123!",obj,01,08,2025]}))
+Ich=impl(Person,([{"luca",18,"179cm",calc(self.age)}],{["21Lu12ca07!",obj,06,08,2025]}))
